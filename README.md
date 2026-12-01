@@ -65,12 +65,6 @@ Explore the repository by topic:
 daily-engineering-practice/
 ├── 01-Java-Basics/
 ├── 02-Arrays/
-│   ├── ArrayIntersection.java
-│   ├── BestTimeToBuySellStock.java
-│   ├── ContainerWithMostWater.java
-│   ├── CountFrequency.java
-│   ├── EquilibriumIndex.java
-│   └── ... more array problems
 ├── 03-Strings/
 ├── 04-Searching/
 ├── 05-Sorting/
